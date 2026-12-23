@@ -1,0 +1,61 @@
+/* Kolto Labs public-site theme: deep water, phosphor cyan, and gauge amber. */
+:root {
+  --kolto-void: #03131c;
+  --kolto-panel: #072130;
+  --kolto-panel-2: #0a2a3b;
+  --kolto-rule: #14394d;
+  --kolto-rule-hi: #215a73;
+  --kolto-prime: #4fe3ee;
+  --kolto-prime-bright: #8ff3f8;
+  --kolto-link: #8fd3ff;
+  --kolto-ember: #ffab5c;
+  --kolto-vital: #6ff5b0;
+  --kolto-gold: #f5c95c;
+  --kolto-ink: #cfe6ec;
+  --kolto-ink-hi: #eefbfd;
+  --kolto-dim: #86a8b5;
+}
+.theme-kolto {
+  --surface-bg: var(--kolto-void);
+  --surface-card: var(--kolto-panel);
+  --surface-raised: var(--kolto-panel-2);
+  --surface-hover: #0d3448;
+  --border-default: var(--kolto-rule);
+  --border-hover: var(--kolto-prime);
+  --text-primary: var(--kolto-ink);
+  --text-secondary: var(--kolto-dim);
+  --text-heading: var(--kolto-prime);
+  --text-on-accent: #02262c;
+  --brand-primary: var(--kolto-prime);
+  --brand-primary-bright: var(--kolto-prime-bright);
+  --brand-accent: var(--kolto-link);
+  --tier-fill: #174459;
+  --tier-text: var(--kolto-gold);
+  --selected-bg: #0e4f5e;
+  --hover-bg: #0d3448;
+  --caret: var(--kolto-prime-bright);
+  --font-default: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+.theme-kolto.modsync-hub {
+  color-scheme: dark;
+  background: radial-gradient(ellipse 120% 80% at 50% -10%, var(--kolto-panel-2) 0%, var(--kolto-void) 58%);
+}
+.theme-kolto .modsync-hub__title,
+.theme-kolto .modsync-hub__card h2 { color: var(--kolto-prime); }
+.theme-kolto .modsync-hub__btn--primary { background: var(--kolto-gold); border-color: var(--kolto-gold); color: var(--kolto-void); }
+.theme-kolto .modsync-hub__btn--ghost { color: var(--kolto-link); border-color: var(--kolto-rule-hi); }
+.theme-kolto .modsync-hub__btn--ghost:hover { background: var(--kolto-panel-2); border-color: var(--kolto-prime); color: var(--kolto-prime-bright); }
+.theme-kolto .modsync-showcase__themes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.theme-kolto .modsync-showcase__theme-panel--kolto { background: var(--kolto-void); }
+.modsync-showcase__theme-panel--kolto .modsync-showcase__theme-name { color: var(--kolto-prime); }
+.modsync-showcase__theme-panel--kolto .modsync-showcase__theme-btn { background: var(--kolto-gold); border-color: var(--kolto-gold); color: var(--kolto-void); }
+.modsync-showcase__theme-panel--kolto .modsync-showcase__chip { background: var(--kolto-rule); color: var(--kolto-prime); }
+.modsync-showcase__theme-panel--kolto .modsync-showcase__chip--tier { background: #174459; color: var(--kolto-vital); }
+.modsync-showcase__theme-panel--kolto .modsync-showcase__progress { background: var(--kolto-rule); }
+.modsync-showcase__theme-panel--kolto .modsync-showcase__progress > i { background: var(--kolto-prime); }
+@media (max-width: 900px) {
+  .theme-kolto .modsync-showcase__themes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .theme-kolto .modsync-showcase__themes { grid-template-columns: 1fr; }
+}
