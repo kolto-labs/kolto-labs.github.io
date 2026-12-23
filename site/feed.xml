@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Kolto Labs updates</title>
+  <id>https://kolto-labs.org/feed.xml</id>
+  <link href="https://kolto-labs.org/feed.xml" rel="self"/>
+  <link href="https://kolto-labs.org/"/>
+  <updated>2026-12-16T19:50:04Z</updated>
+  <author><name>Kolto Labs</name></author>
+  <entry><title>bioware-formats v0.4.0</title><id>https://github.com/kolto-labs/bioware-formats/releases/tag/v0.4.0</id><link href="https://github.com/kolto-labs/bioware-formats/releases/tag/v0.4.0"/><updated>2026-12-16T19:50:04Z</updated><summary>Rust libraries for working with BioWare's own proprietary game engine resources and files.</summary></entry>
+  <entry><title>OdyPatcher v0.2.2</title><id>https://github.com/kolto-labs/OdyPatcher/releases/tag/v0.2.2</id><link href="https://github.com/kolto-labs/OdyPatcher/releases/tag/v0.2.2"/><updated>2026-12-16T03:20:17Z</updated><summary>TSLPatcher rewrite. Installs KotOR and TSL mods.</summary></entry>
+  <entry><title>kotor-mcp v0.4.0</title><id>https://github.com/kolto-labs/kotor-mcp/releases/tag/v0.4.0</id><link href="https://github.com/kolto-labs/kotor-mcp/releases/tag/v0.4.0"/><updated>2026-10-24T16:47:42Z</updated><summary>MCP tools for KotOR to connect AI to the game's proprietary files.</summary></entry>
+  <entry><title>odynsscomp v0.1.0</title><id>https://github.com/kolto-labs/odynsscomp/releases/tag/v0.1.0</id><link href="https://github.com/kolto-labs/odynsscomp/releases/tag/v0.1.0"/><updated>2026-09-08T05:38:24Z</updated><summary>NWScript (.nss) to compiled script (.ncs) compiler for KOTOR I and II. A Rust replacement for nwnnsscomp.exe.</summary></entry>
+  <entry><title>odyedit v0.1.0</title><id>https://github.com/kolto-labs/odyedit/releases/tag/v0.1.0</id><link href="https://github.com/kolto-labs/odyedit/releases/tag/v0.1.0"/><updated>2026-09-08T05:01:19Z</updated><summary>Editor for the changes.ini files that KotOR mod installers read. A Rust rewrite of ChangeEdit, which stopped at Delphi 7.</summary></entry>
+</feed>

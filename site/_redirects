@@ -1,0 +1,11 @@
+/press / 301
+/press/ / 301
+/press/* / 301
+/greets /credits/ 301
+/greets/ /credits/ 301
+/404 / 302
+/404/ / 302
+/404.html / 302
+/join / 302
+/join/ / 302
+/join/* / 302

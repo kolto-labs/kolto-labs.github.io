@@ -1,0 +1,50 @@
+# Kolto Labs
+
+> Kolto Labs is an independent group that builds tools for Star Wars: Knights of the Old Republic I and II. Its main project, Project Telos, is KotOR in the browser with mods, a debugger and TAS tools, and is in development. kq queries a game install from the command line, and kotor-formats is a set of shared Rust libraries for the games' file formats. Both are released. Life support for the Odyssey engine.
+
+Kolto Labs is an independent, non-commercial group that builds tools for Star Wars: Knights of the Old Republic and Knights of the Old Republic II: The Sith Lords. Its main project, Project Telos, is in development: the games in a web browser, with a library of mods and extensions, a full debugger and TAS tools. Players bring their own copy of the game. Released: kq, a command-line tool that lets modders query a game installation, and kotor-formats, shared Rust readers and writers for the games' file formats. Released code is published at github.com/kolto-labs. Kolto Labs is not affiliated with Lucasfilm, Disney, BioWare, Electronic Arts, Obsidian Entertainment, Aspyr Media or Saber Interactive, and its repositories contain no game assets.
+
+## Pages
+
+- [Kolto Labs](https://kolto-labs.org/): Project Telos is KotOR I & II in your browser, with mods, a debugger and TAS tools. In development. Bring your own game.
+- [About Kolto Labs](https://kolto-labs.org/about/): Kolto Labs is an independent, non-commercial fan project. Our main project is Project Telos, KotOR in the browser. We also release kq and Rust format crates.
+- [Projects](https://kolto-labs.org/projects/): Every Kolto Labs project and its status. Project Telos is in development. kq and the Rust format crates are released.
+- [Roadmap](https://kolto-labs.org/roadmap/): What has shipped and what comes next: Project Telos, Hyperstim, Adrenal and Hrakert.
+- [FAQ](https://kolto-labs.org/faq/): Is it legal? Can I play KOTOR in the browser yet? Where does the game come from? How do I install kq? Answers about Project Telos and Kolto Labs.
+- [Credits and prior art](https://kolto-labs.org/credits/): The tools, people and communities Kolto Labs builds on: TSLPatcher, KotOR Tool, DeNCS, Deadly Stream and more.
+- [Play KOTOR](https://kolto-labs.org/play/): Project Telos is in development and not open yet. Here is what it will do and how your own copy of the game gets in.
+
+## Projects
+
+- [kotor-decompiled-scripts](https://github.com/kolto-labs/kotor-decompiled-scripts) (public repository; NWScript): Decompiled vanilla scripts for the KOTOR games.
+- [kolto-labs.github.io](https://github.com/kolto-labs/kolto-labs.github.io) (public repository; HTML): Kolto Labs GitHub Pages for Discord apps.
+- [kotor-mcp](https://github.com/kolto-labs/kotor-mcp) (released; Rust; v0.4.0): MCP tools for KotOR to connect AI to the game's proprietary files.
+- [ModSync.rs](https://github.com/kolto-labs/ModSync.rs) (public repository; Rust; v2.0.0): Canonically orchestrates installation steps for a setup wizard, intended for the game KotOR.
+- [cantina](https://github.com/kolto-labs/cantina) (public repository; Python): Shared libraries for Kolto Labs Discord bots: client setup, command deployment, embeds, env loading.
+- [bioware-formats](https://github.com/kolto-labs/bioware-formats) (released; Rust; v0.4.0): Rust libraries for working with BioWare's own proprietary game engine resources and files.
+- [TASExtension](https://github.com/kolto-labs/TASExtension) (public repository; Python): TAS toolkit for KotOR I, K2 later. Scores are plain text; real-game replay is identical tick for tick; per-tick savestates are next.
+- [odyedit](https://github.com/kolto-labs/odyedit) (released; Rust; v0.1.0): Editor for the changes.ini files that KotOR mod installers read. A Rust rewrite of ChangeEdit, which stopped at Delphi 7.
+- [sourceport](https://github.com/kolto-labs/sourceport) (public repository; C++): Knights of the Unc Representative Democracy.
+- [odynsscomp](https://github.com/kolto-labs/odynsscomp) (released; Rust; v0.1.0): NWScript (.nss) to compiled script (.ncs) compiler for KOTOR I and II. A Rust replacement for nwnnsscomp.exe.
+- [OdyPatcher](https://github.com/kolto-labs/OdyPatcher) (released; Rust; v0.2.2): TSLPatcher rewrite. Installs KotOR and TSL mods.
+- [site](https://github.com/kolto-labs/site) (public repository; TypeScript): Kolto Labs website source.
+- [trask](https://github.com/kolto-labs/trask) (public repository; Not stated): Trask: source-backed KOTOR question answering. Discord bot, HTTP API, indexer and web UI.
+- [swkotor-desktop](https://github.com/kolto-labs/swkotor-desktop) (public repository; Not stated): Electron desktop shell for the swkotor launcher. Loads the launcher and gives the runtime native access to the user's own game folder.
+- [KotorJIT](https://github.com/kolto-labs/KotorJIT) (public repository; C++): BioWare Games Ascendance. Significant enhancements to the event and scripting engine(s).
+- [holovec](https://github.com/kolto-labs/holovec) (public repository; Python): An Old Republic reference collection for search and retrieval.
+- [pazaak](https://github.com/kolto-labs/pazaak) (public repository; Not stated): Pazaak: the card game from KOTOR. Rules engine, Discord bot, matchmaking server and web client.
+- [kotor-runtime-api](https://github.com/kolto-labs/kotor-runtime-api) (public repository; Not stated): Contracts between the KotOR launcher, runtimes, desktop shell, service and backend. Types and schemas only.
+- [hk-86](https://github.com/kolto-labs/hk-86) (public repository; Not stated): HK-86: self-assignable role bot for Discord, with a small web panel.
+
+## Watch the lab: not public yet
+
+- Project Telos (in development; TBD): KotOR in your browser, with mods, a debugger and TAS tools. We're building Project Telos to run KotOR I and II in a web browser, with a library of mods and extensions, a full debugger and TAS tools. It's in development and not open to the public yet. You bring your own game. You'll link a copy from Steam, GOG or Amazon, or upload your own files. Project Telos doesn't include the game.
+- Hyperstim (in development; TBD): A script extender for KotOR and TSL.
+- Adrenal (in development; TBD): Scripting for KotOR and TSL mods.
+- Hrakert (planned; TBD): A long-term project.
+- Ahto (planned; TBD): The Kolto Labs docs hub. This website is its first room.
+
+## Notes
+
+- Kolto Labs is an independent, non-commercial fan project. It is not affiliated with, endorsed by, or sponsored by Lucasfilm, Disney, BioWare, Electronic Arts, Obsidian, Aspyr or Saber Interactive. Star Wars, Knights of the Old Republic and related marks belong to their owners. Our repositories contain no game assets or copyrighted game code. You need a legally obtained copy of the games. We do not condone piracy.
+- Source: https://github.com/kolto-labs

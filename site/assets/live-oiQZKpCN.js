@@ -1,0 +1,1 @@
+import{w as a}from"./index-D7QOY2QN.js";import"./react-CB8Co9gq.js";import"./marked-BIBOdJrI.js";async function e(t,i){const{motion:o}=await a(),n=await(await o()).mount(t,{id:"pl1-credits",crop:"city",signal:i});return()=>n.dispose()}export{e as start};

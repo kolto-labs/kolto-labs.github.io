@@ -1,0 +1,1 @@
+import{w as e}from"./index-D7QOY2QN.js";import"./react-CB8Co9gq.js";import"./marked-BIBOdJrI.js";async function c(n,t){const{motion:i}=await e(),r=await i();if(t.aborted)return()=>{};const o=await r.mount(n,{id:"pl1-notfound",crop:"rift",signal:t});return t.aborted?(o.dispose(),()=>{}):()=>o.dispose()}export{c as mountWindow};
